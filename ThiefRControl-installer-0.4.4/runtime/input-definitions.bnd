@@ -1,0 +1,12 @@
+; Thief RControl input variables. No physical keys are assigned here.
+; Loaded through user:/default.bnd into every native input context.
+all ibset trc_run 0
+all ibset trc_creep 0
+; Custom variables have no native channel aggregator. Set their default values
+; explicitly on both edges instead of relying on +variable channel aggregation.
+; Native +walkfast/-walkfast use the same paired-alias dispatch mechanism.
+all alias +trc_run "trc_run 1"
+all alias -trc_run "trc_run 0"
+all alias +trc_creep "trc_creep 1"
+all alias -trc_creep "trc_creep 0"
+all ibset trc_ready 0.75
